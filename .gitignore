@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+build/
+dist/
+*.spec
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地测试用的视频，别传上去
+*.mp4
+*.mkv
+*.avi
+*.mov
